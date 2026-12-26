@@ -2,6 +2,8 @@
 
 One of the four sites of Debnath Studio. The place is kept; the projects are on their way.
 
+**Live site:** https://shipudebnath.github.io/debnath-interior/
+
 ## Put it online with GitHub Pages
 1. Make a new repository named `debnath-interior` and put everything in this folder into it. The easiest way is **GitHub Desktop** (Add local repository, then Publish): the web page takes only 100 files at a time.
 2. Open **Settings → Pages**, choose **Deploy from a branch**, branch `main`, folder `/ (root)`, and save.

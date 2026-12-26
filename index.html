@@ -34,5 +34,5 @@ const MOTIF={A:'<path d="M40 210h320"/><path d="M80 210V96l70-38 70 38v114"/><pa
  L:'<path d="M20 206q60-40 120-22t110-26 130-18"/><path class="d" d="M20 186q62-44 122-26t108-28 130-14M20 164q66-50 124-30t104-30 132-12M20 226q58-32 118-16t114-20 128-20"/><path d="M96 150V96M96 118l-16-14M96 128l18-18M232 128V70M232 92l-18-16M232 104l20-20M318 122V84"/><circle cx="96" cy="84" r="26"/><circle cx="232" cy="56" r="32"/><circle cx="318" cy="70" r="20"/>'};
 $('h').innerHTML=F[K].home.h.join('<br>');$('p').textContent=F[K].home.p;$('m').innerHTML='<svg viewBox="20 20 360 210" aria-hidden="true">'+MOTIF[K]+'</svg>';
 $('nv').innerHTML=Object.keys(F).map(k=>k===K?'<b>'+F[k].short+'</b>':F[k].url?'<a href="'+F[k].url+'" target="'+T+'" rel="noopener">'+F[k].short+'</a>':'<span title="Coming soon">'+F[k].short+'</span>').join('');
-$('ml').textContent=S.email;$('ml').href='mailto:'+S.email;
+$('ml').textContent=S.email||(S.link||'').replace(/^https?:\/\//,'');$('ml').href=S.email?'mailto:'+S.email:S.link;
 </script></body></html>
